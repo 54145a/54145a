@@ -23,21 +23,22 @@
 * 🪴 Open-source projects I contributed to
 
 #### ⛵ Being actively worked on
-* 🌼 145Storage2
-* 🌼 Culiq
+* 🌼 Culiq https://github.com/54145a/Culiq
 * 🌱 node-??-over-????????
 * 🌱 w????????-over-????????
 
 #### 🛠 maintained
-* 🌼 145watch
-* 🪴 strict-queryselector
-* 🌱 D3F
-* 🌱 F???? ??????
+* 🌼 Edge CRX Downloader https://scriptcat.org/zh-CN/script-show-page/7292
+* 🌼 145watch https://github.com/54145a/145watch
+* 🌼 145Storage https://github.com/54145a/145Storage2
 
 #### 💤️ Suspended
+* 🪴 strict-queryselector https://github.com/keupoz/strict-queryselector
 * 🌼 Image sharing with Base64URL
 * 🌱 L???????-????????or
 * 🌱 145key
+* 🌱 D3F
+* 🌱 F???? ??????
 
 #### 🗑 Deprecated
 <details>
