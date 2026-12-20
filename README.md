@@ -16,7 +16,6 @@
 * Rust&Tauri
 
 ### 🔭 My Projects
-* ~~Dead projects~~
 * ❓ This project existed, but its source code was lost.
 * 🌼 Open-source projects
 * 🌱 Incoming open-source projects
@@ -28,7 +27,6 @@
 * 🌱 w????????-over-????????
 
 #### 🛠 maintained
-* 🌼 Edge CRX Downloader https://scriptcat.org/zh-CN/script-show-page/7292
 * 🌼 145watch https://github.com/54145a/145watch
 * 🌼 145Storage https://github.com/54145a/145Storage2
 
@@ -41,7 +39,12 @@
 * 🌱 F???? ??????
 
 #### 🗑 Deprecated
-<details>
+* 🌼 Dao3 static tool
+* 🌼 Three.js scan-based pathfinding & ← based indoor navigation
+* 🌼 dsh-workbuddy-connect-codebuddy-cli-patch https://github.com/54145a/dsh-workbuddy-connect-codebuddy-cli-patch
+* 🌼 Edge CRX Downloader https://scriptcat.org/zh-CN/script-show-page/7292
+
+<details><summary>and more …</summary>
 
 * 🌼~~145安全大师~~
 * 🌼❓~~145速建大师~~
@@ -55,15 +58,12 @@
 * 🌼~~Daoscus~~
 * 🌼~~145Storage legacy~~
 * 🌼~~Dao3 http bridge~~
-* 🌼~~Dao3 static tool~~
 * 🌼~~Open CyberWar(aka 次时空对决)~~
 * 🌼Fandom Codemao Wiki
 * 🌼~~Battle of Pens(BOP)~~
 * ~~Code Forward~~
-* 🌱Three.js scan-based pathfinding & ← based indoor navigation
 * 🌼~~essh~~
-* Input Island
-* ~~https://github.com/54145a/dsh-workbuddy-connect-codebuddy-cli-patch~~
+* ~~Input Island~~
 
 </details>
 
