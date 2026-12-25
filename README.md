@@ -11,12 +11,8 @@
 * Python&ML
 * Algorithm
 
-### ❓  Skills hoping to develop
-* C++&Qt
-* Rust&Tauri
-
 ### 🔭 My Projects
-* ❓ This project existed, but its source code was lost.
+* ❓ Lost projects
 * 🌼 Open-source projects
 * 🌱 Incoming open-source projects
 * 🪴 Open-source projects I contributed to
