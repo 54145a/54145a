@@ -27,7 +27,6 @@
 * 🌱 w????????-over-????????
 
 #### 🛠 maintained
-* 🌼 145watch https://github.com/54145a/145watch
 * 🌼 145Storage https://github.com/54145a/145Storage2
 
 #### 💤️ Suspended
@@ -43,6 +42,7 @@
 * 🌼 Three.js scan-based pathfinding & ← based indoor navigation
 * 🌼 dsh-workbuddy-connect-codebuddy-cli-patch https://github.com/54145a/dsh-workbuddy-connect-codebuddy-cli-patch
 * 🌼 Edge CRX Downloader https://scriptcat.org/zh-CN/script-show-page/7292
+* 🌼 145watch https://github.com/54145a/145watch
 
 <details><summary>and more …</summary>
 
